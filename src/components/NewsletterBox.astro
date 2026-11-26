@@ -1,0 +1,37 @@
+---
+// shortcut: action placeholder, reemplazar con endpoint de Buttondown o Substack antes de publicar
+const actionUrl = "#";
+---
+
+<section
+  aria-label="Suscripción al newsletter"
+  class="border-border bg-muted/40 my-6 rounded-lg border p-5"
+>
+  <p class="font-semibold">
+    Recibe nuevos artículos y blueprints de código cada 15 días.
+  </p>
+  <p class="mt-1 text-sm opacity-80">
+    Sin spam. Solo arquitectura, contratos estrictos y LLMs en producción.
+  </p>
+  <form
+    action={actionUrl}
+    method="post"
+    class="mt-4 flex flex-col gap-2 sm:flex-row"
+  >
+    <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+    <input
+      id="newsletter-email"
+      type="email"
+      name="email"
+      required
+      placeholder="tu@correo.dev"
+      class="border-border bg-background focus:border-accent flex-1 rounded border px-3 py-2 text-sm focus:outline-none"
+    />
+    <button
+      type="submit"
+      class="bg-accent text-background cursor-pointer rounded px-4 py-2 text-sm font-medium transition-opacity hover:opacity-90"
+    >
+      Suscribirme
+    </button>
+  </form>
+</section>

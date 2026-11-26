@@ -1,0 +1,25 @@
+---
+title: "Arquitectura híbrida determinista para LLMs en producción"
+author: "codingwill"
+pubDatetime: 2026-11-26T06:00:00Z
+featured: true
+draft: false
+tags:
+  - arquitectura
+  - llm
+  - determinismo
+description: "Por qué separar el control de flujo determinista de la inferencia probabilística evita fallos silenciosos en producción."
+---
+
+> [!NOTE]
+> Artículo inicial de **codingwill.dev**. Reemplaza este borrador con el contenido completo del Artículo #1 cuando estés listo para publicar.
+
+## El problema
+
+Los modelos de lenguaje son probabilísticos por naturaleza; tus sistemas de producción no deberían serlo.
+
+## Principios base
+
+1. **Contratos estrictos en los bordes:** toda entrada y salida del modelo pasa por validación de esquema.
+2. **Control de flujo fuera del prompt:** las decisiones críticas viven en código tipado, no en instrucciones en lenguaje natural.
+3. **Degradación explícita:** cada fallo de formato o latencia tiene una ruta determinista de recuperación.
