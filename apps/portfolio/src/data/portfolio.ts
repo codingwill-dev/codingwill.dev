@@ -201,6 +201,7 @@ export const PORTFOLIO = {
         },
         stack: ["TypeScript", "React Three Fiber", "Three.js", "Bun", "Web Audio"],
         url: "https://retrobench.codingwill.dev",
+        repo: "https://github.com/codingwill-dev/retro-bench",
       },
       {
         id: "switch2d",
