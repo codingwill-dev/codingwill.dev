@@ -47,6 +47,7 @@ export default {
 
     postsTitle: "Posts",
     postsDesc: "All the articles I've posted.",
+    noPosts: "No posts published yet.",
 
     archivesTitle: "Archives",
     archivesDesc: "All the articles I've archived.",

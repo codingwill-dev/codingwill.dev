@@ -47,6 +47,7 @@ export default {
 
     postsTitle: "Artículos",
     postsDesc: "Todos los artículos publicados.",
+    noPosts: "Aún no hay artículos publicados.",
 
     archivesTitle: "Archivo",
     archivesDesc: "Todos los artículos archivados.",

@@ -1,6 +1,7 @@
 ---
-import type { GetStaticPaths } from "astro";
-import { getCollection } from "astro:content";
+import type { GetStaticPaths, Page } from "astro";
+import { getCollection, type CollectionEntry } from "astro:content";
+import { getRelativeLocaleUrl } from "astro:i18n";
 import Layout from "@/layouts/Layout.astro";
 import Header from "@/components/Header.astro";
 import Breadcrumb from "@/components/Breadcrumb.astro";
@@ -13,8 +14,35 @@ import { useTranslations } from "@/i18n";
 import config from "@/config";
 
 export const getStaticPaths = (async ({ paginate }) => {
-  const posts = await getCollection("posts", ({ data }) => !data.draft);
-  return paginate(getSortedPosts(posts), { pageSize: config.posts.perPage });
+  const posts = await getCollection("posts");
+  const sortedPosts = getSortedPosts(posts);
+  if (sortedPosts.length === 0) {
+    // Astro's paginate([]) returns no routes, which would 404 /posts/
+    return [
+      {
+        params: { page: undefined },
+        props: {
+          page: {
+            data: [],
+            start: 0,
+            end: 0,
+            size: config.posts.perPage,
+            total: 0,
+            currentPage: 1,
+            lastPage: 1,
+            url: {
+              current: getRelativeLocaleUrl(config.site.lang, "posts"),
+              prev: undefined,
+              next: undefined,
+              first: undefined,
+              last: undefined,
+            },
+          } satisfies Page<CollectionEntry<"posts">>,
+        },
+      },
+    ];
+  }
+  return paginate(sortedPosts, { pageSize: config.posts.perPage });
 }) satisfies GetStaticPaths;
 
 const { page } = Astro.props;
@@ -29,9 +57,17 @@ const t = useTranslations(locale);
   <Breadcrumb />
 
   <Main pageTitle={t.pages.postsTitle} pageDesc={t.pages.postsDesc}>
-    <ul>
-      {page.data.map(data => <Card {...data} />)}
-    </ul>
+    {
+      page.data.length === 0 ? (
+        <p class="italic opacity-80">{t.pages.noPosts}</p>
+      ) : (
+        <ul>
+          {page.data.map(data => (
+            <Card {...data} />
+          ))}
+        </ul>
+      )
+    }
   </Main>
 
   <Pagination {page} />
