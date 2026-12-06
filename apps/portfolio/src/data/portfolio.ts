@@ -228,7 +228,6 @@ export const PORTFOLIO = {
         },
         stack: ["Astro", "React Three Fiber", "Tailwind v4", "Cloudflare"],
         url: "https://blog.codingwill.dev",
-        repo: "https://github.com/codingwill-dev",
       },
     ] satisfies ProjectItem[],
   },
