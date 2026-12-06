@@ -215,7 +215,7 @@ export const PORTFOLIO = {
           es: "Puente BLE en espacio de usuario y daemon de gamepad virtual en Linux para controles Nintendo Switch 2. Evita el stack BlueZ GATT para estabilidad en juego, soporta Joy-Con 2 combinados, vibración y giroscopio DSU/cemuhook sin root.",
         },
         stack: ["Rust", "Linux", "BLE", "uinput", "DSU"],
-        repo: "https://github.com/williamrolando88/switch2d",
+        repo: "https://github.com/codingwill-dev/switch2d",
       },
       {
         id: "codingwill-hub",
