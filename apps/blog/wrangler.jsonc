@@ -1,0 +1,14 @@
+{
+  "name": "codingwill-blog",
+  "compatibility_date": "2026-12-05",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "blog.codingwill.dev",
+      "custom_domain": true
+    }
+  ]
+}
