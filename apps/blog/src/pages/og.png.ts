@@ -126,18 +126,35 @@ export const GET: APIRoute = async context => {
                       props: {
                         style: {
                           display: "flex",
-                          justifyContent: "flex-end",
+                          justifyContent: "space-between",
+                          alignItems: "center",
                           width: "100%",
                           marginBottom: "8px",
                           fontSize: 28,
                         },
-                        children: {
-                          type: "span",
-                          props: {
-                            style: { overflow: "hidden", fontWeight: "bold" },
-                            children: new URL(config.site.url).hostname,
+                        children: [
+                          {
+                            type: "span",
+                            props: {
+                              style: {
+                                background: "#212737",
+                                color: "#eaedf3",
+                                padding: "6px 14px",
+                                borderRadius: "8px",
+                                fontWeight: "bold",
+                                fontSize: 24,
+                              },
+                              children: "> cw_",
+                            },
                           },
-                        },
+                          {
+                            type: "span",
+                            props: {
+                              style: { overflow: "hidden", fontWeight: "bold" },
+                              children: new URL(config.site.url).hostname,
+                            },
+                          },
+                        ],
                       },
                     },
                   ],

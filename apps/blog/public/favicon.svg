@@ -1,21 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
-  <rect width="128" height="128" rx="24" class="bg" />
+  <rect width="128" height="128" rx="24" fill="#212737" />
   <text
     x="50%"
-    y="55%"
+    y="54%"
     dominant-baseline="middle"
     text-anchor="middle"
     font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
-    font-size="40"
+    font-size="42"
     font-weight="700"
-    class="fg"
-  >&gt; cw_</text>
-  <style>
-    .bg { fill: #111827; }
-    .fg { fill: #F9FAFB; }
-    @media (prefers-color-scheme: dark) {
-      .bg { fill: #F9FAFB; }
-      .fg { fill: #111827; }
-    }
-  </style>
+    letter-spacing="-2"
+  ><tspan fill="#ff6b01">&gt; </tspan><tspan fill="#eaedf3">cw</tspan><tspan fill="#ff6b01">_</tspan></text>
 </svg>

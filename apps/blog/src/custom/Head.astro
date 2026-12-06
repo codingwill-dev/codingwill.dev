@@ -3,8 +3,45 @@
 // your own tags here: analytics, site verification, extra <meta> or
 // <link>, stylesheets. This file is yours: AstroPaper never changes it
 // after release.
+import config from "@/config";
+import { getAssetPath } from "@/utils/withBase";
+
 type Props = {
   title: string;
   description: string;
 };
+
+const isHome = Astro.url.pathname === "/";
+const websiteSchema = isHome
+  ? JSON.stringify({
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      name: config.site.title,
+      url: config.site.url,
+      description: config.site.description,
+      inLanguage: config.site.lang,
+      publisher: {
+        "@type": "Person",
+        name: config.site.author,
+        ...(config.site.profile && { url: config.site.profile }),
+        sameAs: config.socials
+          .map(s => s.url)
+          .filter(url => url.startsWith("https://")),
+      },
+    }).replace(/</g, "\\u003c")
+  : null;
 ---
+
+<link
+  rel="apple-touch-icon"
+  sizes="180x180"
+  href={getAssetPath("apple-touch-icon.png")}
+/>
+<meta property="og:locale" content={config.site.lang} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+{
+  websiteSchema && (
+    <script is:inline type="application/ld+json" set:html={websiteSchema} />
+  )
+}

@@ -31,3 +31,5 @@ pnpm-debug.log*
 
 # docker compose
 compose.override.yaml
+
+.wrangler/
