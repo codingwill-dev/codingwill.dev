@@ -1,0 +1,32 @@
+---
+import { Font } from "astro:assets";
+import "@/styles/global.css";
+import { PortfolioApp } from "@/components/PortfolioApp";
+---
+
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Will — codingwill.dev</title>
+    <meta
+      name="description"
+      content="Mechanical engineer turned entrepreneur & software developer building deterministic, reliable AI systems for real business workflows."
+    />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <Font cssVariable="--font-google-sans-code" preload />
+    <script is:inline>
+      (() => {
+        const stored = localStorage.getItem("codingwill-theme");
+        const theme = stored === "light" || stored === "dark" ? stored : "dark";
+        document.documentElement.dataset.theme = theme;
+      })();
+    </script>
+  </head>
+  <body>
+    <PortfolioApp client:only="react" />
+  </body>
+</html>

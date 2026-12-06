@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-surface: var(--surface);
+  --font-mono: var(--font-google-sans-code), ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Light theme — aligned with blog.codingwill.dev */
+:root,
+[data-theme="light"] {
+  --background: #fdfdfd;
+  --surface: rgba(253, 253, 253, 0.88);
+  --foreground: #282728;
+  --accent: #006cac;
+  --accent-foreground: #ffffff;
+  --muted: #e6e6e6;
+  --muted-foreground: #5c6470;
+  --border: #d5dce3;
+  color-scheme: light;
+}
+
+/* Dark theme — aligned with blog.codingwill.dev */
+[data-theme="dark"] {
+  --background: #212737;
+  --surface: rgba(26, 32, 46, 0.88);
+  --foreground: #eaedf3;
+  --accent: #ff6b01;
+  --accent-foreground: #ffffff;
+  --muted: #343f60;
+  --muted-foreground: #afb9ca;
+  --border: #3b486b;
+  color-scheme: dark;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-mono);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Subtle CAD corner ticks on HUD panels */
+.cad-panel {
+  background: var(--surface);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--border);
+}
+
+.cad-scroll::-webkit-scrollbar {
+  width: 5px;
+}
+
+.cad-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.cad-scroll::-webkit-scrollbar-thumb {
+  background: var(--border);
+}

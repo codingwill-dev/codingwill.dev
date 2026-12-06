@@ -5,6 +5,9 @@
     "apps/*"
   ],
   "scripts": {
+    "dev:portfolio": "bun --filter @codingwill/portfolio dev",
+    "build:portfolio": "bun --filter @codingwill/portfolio build",
+    "preview:portfolio": "bun --filter @codingwill/portfolio preview",
     "dev:blog": "bun --filter @codingwill/blog dev",
     "build:blog": "bun --filter @codingwill/blog build",
     "preview:blog": "bun --filter @codingwill/blog preview",

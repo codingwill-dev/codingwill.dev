@@ -1,0 +1,14 @@
+{
+  "name": "codingwill-portfolio",
+  "compatibility_date": "2026-12-06",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  },
+  "routes": [
+    {
+      "pattern": "codingwill.dev",
+      "custom_domain": true
+    }
+  ]
+}
