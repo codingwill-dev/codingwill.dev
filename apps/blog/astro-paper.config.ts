@@ -2,12 +2,12 @@ import { defineAstroPaperConfig } from "./src/types/config";
 
 export default defineAstroPaperConfig({
   site: {
-    url: "https://codingwill.dev/",
+    url: "https://blog.codingwill.dev/",
     title: "codingwill.dev",
     description:
       "Ingeniería de IA Determinista. Patrones de arquitectura, contratos estrictos y control de flujo para llevar LLMs a producción sin romper tus sistemas.",
     author: "codingwill",
-    profile: "https://codingwill.dev/about/",
+    profile: "https://blog.codingwill.dev/about/",
     ogImage: "default-og.jpg",
     lang: "es",
     timezone: "UTC",
