@@ -154,6 +154,7 @@ export const PORTFOLIO = {
     ],
     stack: [
       "TypeScript",
+      "Ruby on Rails",
       "Rust",
       "Python",
       "Go",
@@ -161,6 +162,7 @@ export const PORTFOLIO = {
       "Astro",
       "React / Three.js",
       "PostgreSQL",
+      "Google Cloud Platform",
       "Cloudflare",
       "Docker",
     ],
@@ -267,7 +269,17 @@ export const PORTFOLIO = {
         href: "mailto:hola@codingwill.dev",
       },
       {
-        label: "GitHub",
+        label: "LinkedIn",
+        value: "linkedin.com/in/william-morales-palma",
+        href: "https://www.linkedin.com/in/william-morales-palma/",
+      },
+      {
+        label: "GitHub (Personal)",
+        value: "github.com/williamrolando88",
+        href: "https://github.com/williamrolando88",
+      },
+      {
+        label: "GitHub (Org)",
         value: "github.com/codingwill-dev",
         href: "https://github.com/codingwill-dev",
       },
