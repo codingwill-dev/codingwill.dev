@@ -3,7 +3,7 @@ title: "Sobre mí"
 description: "Quién está detrás de codingwill.dev, stack técnico y contacto."
 ---
 
-Soy **Will** ([@codingwill](https://github.com/codingwill)). Construyo sistemas donde la inteligencia artificial opera bajo contratos estrictos, validación determinista y arquitectura mantenible.
+Soy **Will** ([@codingwill-dev](https://github.com/codingwill-dev)). Construyo sistemas donde la inteligencia artificial opera bajo contratos estrictos, validación determinista y arquitectura mantenible.
 
 ## Stack principal
 
@@ -13,6 +13,6 @@ Soy **Will** ([@codingwill](https://github.com/codingwill)). Construyo sistemas 
 
 ## Contacto
 
-- GitHub: [github.com/codingwill](https://github.com/codingwill)
+- GitHub: [github.com/codingwill-dev](https://github.com/codingwill-dev)
 - Correo: [hola@codingwill.dev](mailto:hola@codingwill.dev)
 - Feed RSS: [/rss.xml](/rss.xml)

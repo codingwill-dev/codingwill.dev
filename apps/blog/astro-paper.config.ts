@@ -29,7 +29,7 @@ export default defineAstroPaperConfig({
     toc: true,
   },
   socials: [
-    { name: "github", url: "https://github.com/codingwill" },
+    { name: "github", url: "https://github.com/codingwill-dev" },
     { name: "mail", url: "mailto:hola@codingwill.dev" },
   ],
   shareLinks: [
